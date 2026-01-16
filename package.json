@@ -1,0 +1,30 @@
+{
+    "name": "media-hub",
+    "version": "1.0.0",
+    "description": "Unified media hub for streaming services and local video playback",
+    "main": "main.js",
+    "scripts": {
+        "start": "electron .",
+        "build": "electron-builder --win",
+        "pack": "electron-builder --dir"
+    },
+    "author": "Media Hub",
+    "license": "MIT",
+    "devDependencies": {
+        "@electron/asar": "^4.0.1",
+        "electron": "^28.0.0",
+        "electron-builder": "^24.9.1"
+    },
+    "build": {
+        "appId": "com.mediahub.app",
+        "productName": "Media Hub",
+        "win": {
+            "target": "nsis",
+            "icon": "assets/icons/icon.png"
+        },
+        "nsis": {
+            "oneClick": false,
+            "allowToChangeInstallationDirectory": true
+        }
+    }
+}
